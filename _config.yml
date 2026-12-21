@@ -8,7 +8,7 @@ collections:
   research:
     output: false
   writing:
-    output: false
+    output: true
 
 exclude:
   - README.md

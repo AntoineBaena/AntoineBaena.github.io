@@ -1,4 +1,6 @@
 ---
+layout: writing
+permalink: /writing/ecb-recruitment-guide/
 title: "You want to stay at the ECB? A personal guide to recruitment procedures"
 date: 2026-06-30
 summary: "A personal roadmap to help colleagues understand the recruitment process and what to expect."

@@ -977,6 +977,46 @@ p {
   max-width: 720px;
 }
 
+.writing-page {
+  padding: clamp(3.5rem, 8vw, 6rem) 1.5rem;
+}
+
+.writing-article {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.writing-back {
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+.writing-page-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.writing-page-header h1 {
+  max-width: 720px;
+  margin-bottom: 0.8rem;
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.writing-page-header > .summary {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.writing-article > .article-content {
+  max-width: 720px;
+}
+
 @media (max-width: 720px) {
   .site-header {
     align-items: flex-start;

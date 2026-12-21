@@ -1,4 +1,6 @@
 ---
+layout: writing
+permalink: /writing/where-ecb-economists-present/
 title: "Where do ECB economists present their research? Key conferences"
 date: 2026-12-14
 summary: "A snapshot of where ECB economists and their peers present new research, including work before it becomes a published paper."

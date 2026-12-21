@@ -8,6 +8,7 @@ authors:
     url: https://sites.google.com/site/thomasjcgarcia/home
 paper_url: /assets/papers/swing_pricing_paper_2022_05_07.pdf
 poster_url: /assets/papers/swing_pricing_poster_2022_05_07.pdf
+publication_url: https://publications.banque-france.fr/sites/default/files/medias/documents/wp914.pdf
 figure: /assets/images/a_flow.png
 figure_alt: Estimated impact of swing pricing on fund flows around implementation
 conferences:

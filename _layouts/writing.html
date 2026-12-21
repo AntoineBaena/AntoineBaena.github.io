@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<main class="writing-page">
+  <article class="writing-article">
+    <a class="text-link writing-back" href="{{ '/' | relative_url }}#writing">← Back to writing</a>
+    <header class="writing-page-header">
+      <p class="eyebrow">Writing · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time></p>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.summary %}<p class="summary">{{ page.summary }}</p>{% endif %}
+    </header>
+    <div class="article-content">{{ content }}</div>
+  </article>
+</main>
