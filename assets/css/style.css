@@ -230,7 +230,9 @@ p {
   margin-left: 0.035em;
   border-radius: 50%;
   background: var(--accent);
-  font-size: 0;
+  color: transparent;
+  font-size: inherit;
+  line-height: 0;
   vertical-align: 0.12em;
 }
 
