@@ -118,15 +118,7 @@ main {
 
 .brand-signature-dot,
 .hero h1 .accent-period {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  overflow: hidden;
-  border-radius: 0;
-  background-color: var(--accent);
-  color: transparent;
-  font-size: 0;
-  line-height: 0;
+  color: var(--accent);
 }
 
 .brand-mark {
@@ -596,6 +588,38 @@ p {
   color: var(--ink-muted);
   font-size: var(--text-sm);
   line-height: 1.6;
+}
+
+.teaching-experience {
+  margin-top: 3rem;
+}
+
+.teaching-heading {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.4rem, 2.5vw, 1.75rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.teaching-item h4 {
+  margin-bottom: 0.3rem;
+  font-family: var(--font-body);
+  font-size: var(--text-h3);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.teaching-topics {
+  max-width: 660px;
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.teaching-topics li + li {
+  margin-top: 0.3rem;
 }
 
 .post-list {
