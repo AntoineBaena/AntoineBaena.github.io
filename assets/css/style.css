@@ -22,6 +22,7 @@
   --text-poster: clamp(5rem, 11vw, 10rem);
   --text-title: clamp(2.5rem, 6vw, 5rem);
   --text-h2: clamp(2rem, 3.8vw, 3.25rem);
+  --text-section-title: clamp(2.35rem, 4.6vw, 4rem);
   --text-h3: 1.125rem;
   --text-lead: clamp(1.0625rem, 1.5vw, 1.25rem);
   --text-body: 1rem;
@@ -181,7 +182,7 @@ main {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
   grid-template-areas: "portrait content";
   gap: clamp(2.5rem, 7vw, 7rem);
   align-items: center;
@@ -330,6 +331,8 @@ p {
 .hero-note {
   grid-area: portrait;
   align-self: center;
+  max-width: 440px;
+  justify-self: start;
   padding: 0.9rem;
   border: var(--border-width) solid var(--border-strong);
   background: var(--surface);
@@ -387,7 +390,6 @@ p {
 
 .section {
   padding-block: var(--section-gap);
-  border-top: var(--border-width) solid var(--border);
   scroll-margin-top: 2rem;
 }
 
@@ -397,8 +399,7 @@ p {
   justify-content: space-between;
   gap: 1.5rem;
   margin-bottom: 2.4rem;
-  padding-bottom: 1rem;
-  border-bottom: var(--border-width) solid var(--border);
+  padding-bottom: 0;
 }
 
 .section-heading h2,
@@ -406,7 +407,7 @@ p {
 .listing-header h1 {
   margin-bottom: 0;
   font-family: var(--font-body);
-  font-size: var(--text-h2);
+  font-size: var(--text-section-title);
   font-weight: 650;
   letter-spacing: -0.045em;
   line-height: 1.05;
@@ -424,10 +425,6 @@ p {
 .text-link:hover,
 .back-link:hover {
   color: var(--ink);
-}
-
-.research-list {
-  border-top: var(--border-width) solid var(--border);
 }
 
 .research-card {
@@ -530,10 +527,6 @@ p {
 .education-note strong {
   color: var(--ink);
   font-weight: 650;
-}
-
-.timeline {
-  border-top: var(--border-width) solid var(--border);
 }
 
 .timeline-item {
@@ -1015,7 +1008,7 @@ p {
 .portrait {
   display: block;
   width: 100%;
-  aspect-ratio: 0.84;
+  aspect-ratio: 1;
   margin: 0;
   border: 0;
   filter: grayscale(1);
@@ -1192,10 +1185,6 @@ p {
 
 .project-feature .button {
   margin-top: 0.5rem;
-}
-
-.writing-list {
-  border-top: var(--border-width) solid var(--border);
 }
 
 .writing-card {
