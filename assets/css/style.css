@@ -116,6 +116,10 @@ main {
   text-transform: uppercase;
 }
 
+.brand-signature-dot {
+  color: var(--accent);
+}
+
 .brand-mark {
   display: inline-flex;
   width: 38px;
@@ -246,12 +250,12 @@ p {
 .hero h1 {
   margin-bottom: 1.6rem;
   font-family: var(--font-display);
-  font-size: clamp(4rem, 6.5vw, 7rem);
+  font-size: clamp(3.5rem, 6.5vw, 6rem);
   font-weight: 400;
   letter-spacing: -0.035em;
   line-height: 0.92;
   text-transform: uppercase;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .hero h1 .accent-period {
