@@ -386,7 +386,6 @@ p {
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1;
-  text-transform: uppercase;
 }
 
 .text-link,
@@ -476,6 +475,12 @@ p {
 .section-body > p {
   max-width: 620px;
   color: var(--ink-muted);
+}
+
+.section-body > .section-lede {
+  color: var(--ink);
+  font-size: var(--text-lead);
+  line-height: 1.45;
 }
 
 .education-note {
