@@ -8,4 +8,4 @@ tags:
   - conferences
   - research
 ---
-I added a dedicated European Central Bank profile to [EconWIP](https://www.econwip.eu/) to make the ECB's research footprint across academic and policy conferences easier to explore. It helps surface both working papers and the conferences where researchers are presenting them.
+I added a dedicated European Central Bank profile to [EconWIP.eu](https://www.econwip.eu/) to make the ECB's research footprint across academic and policy conferences easier to explore. It helps surface both working papers and the conferences where researchers are presenting them.

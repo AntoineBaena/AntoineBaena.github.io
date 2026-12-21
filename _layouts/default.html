@@ -16,19 +16,20 @@
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K794LVL');
     </script>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='48'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Arial,sans-serif' font-size='52' font-weight='700' fill='%23294bff'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <a class="site-brand" href="{{ '/' | relative_url }}">
-        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-mark" aria-hidden="true">€</span>
         <span>Antoine Baena</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}#writing"{% if page.layout == "writing" %} aria-current="page"{% endif %}>Writing</a>
         <a href="{{ '/' | relative_url }}#experience">Work</a>
         <a href="{{ '/' | relative_url }}#research">Research</a>
+        <a href="{{ '/' | relative_url }}#projects">Projects</a>
         <a href="{{ '/' | relative_url }}#about">About</a>
       </nav>
       <a class="nav-cta" href="mailto:antoine.baena@ecb.europa.eu">Get in touch <span aria-hidden="true">↗</span></a>
