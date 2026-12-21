@@ -1,0 +1,14 @@
+title: Antoine Baena
+description: Financial stability research and macroprudential policy by Antoine Baena.
+url: https://www.antoinebaena.com
+baseurl: ""
+markdown: kramdown
+
+collections:
+  research:
+    output: false
+  writing:
+    output: false
+
+exclude:
+  - README.md

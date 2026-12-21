@@ -1,296 +1,225 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELLHEG93MF"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-ELLHEG93MF');
-    </script>
-    
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Poppins:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
-    <link rel="stylesheet" href="stylesheet.css">
-  
-    <title>Antoine Baena - Economist | Personal website</title>
-    <meta name="description" content="Economist at Banque de France, Ph.D Candidate at Paris Dauphine University">
-    <meta name="keywords" content="Economist, Economics, Financial stability, Macroprudential, Paris, France, Banque de France">
-    
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇫🇷</text></svg>">
-
-  <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-K794LVL');</script>
-  <!-- End Google Tag Manager -->
-    
-  </head>
-  <body>
-
-    <!-- GENERAL PRESENTATION -->
-    <div class="row">
-      <div class="col-md-5 col-sm-0 themed-grid-col">
-        <div class="container-fluid container_central_left"></div>
+---
+layout: default
+title: Home
+description: Antoine Baena is a Financial Stability Expert at the European Central Bank, working on financial stability and macroprudential policy.
+permalink: /
+---
+<main>
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Financial stability · Economics</p>
+      <h1 id="intro-title">Antoine Baena</h1>
+      <p class="hero-lede">I study how risks build and travel across the financial system.</p>
+      <p class="hero-description">
+        I am a Financial Stability Expert at the European Central Bank, working on system-wide stress testing, macroprudential policy and the links between banks and non-bank financial institutions.
+      </p>
+      <div class="button-row">
+        <a class="button button-primary" href="#projects">My current project <span aria-hidden="true">↓</span></a>
+        <a class="button button-secondary" href="{{ '/assets/papers/resume_antoine_baena_2024.pdf' | relative_url }}">CV PDF (2024) <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="col-md-7 col-sm-0 themed-grid-col">
-        <div class="container-fluid container_central_right"></div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/antoinebaena/">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://scholar.google.com/citations?user=SmjQwb8AAAAJ&amp;hl=fr&amp;oi=ao">Google Scholar</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:antoine.baena@ecb.europa.eu">Email</a>
       </div>
     </div>
-  </div>
+    <aside class="hero-note" aria-label="Current position">
+      <img class="portrait" src="{{ '/assets/images/picture_antoine.jpeg' | relative_url }}" alt="Portrait of Antoine Baena">
+      <p class="eyebrow">Current role</p>
+      <h2>Financial Stability Expert</h2>
+      <p>European Central Bank<br>DG-HOL/STE · Since 2026</p>
+      <a href="https://www.ecb.europa.eu/">European Central Bank <span aria-hidden="true">↗</span></a>
+    </aside>
+  </section>
 
-  <div class="container-fluid background_mobile">
-    <div class="row mb-7 container_central_central">
-      <div class="col-md-5 col-sm-12 small_container_c_l shadow-lg novpadding2 nohpadding1" style="position: relative;">
-        <div class="container mb-3 mt-5 text-center", style="padding-right: 20%; padding-left: 20%;">
-          <img src="picture_antoine.png" class="img-fluid rounded" alt="Antoine Baena personal photo">
+  <section class="section split-section" id="about" aria-labelledby="about-title">
+    <div class="section-intro">
+      <p class="eyebrow">About</p>
+      <h2>Connecting financial stability research with policy.</h2>
+    </div>
+    <div class="section-body">
+      <p>My work spans system-wide stress testing, bank and non-bank financial interconnections, liquidity risk and the design of prudential policy. I have worked at the European Central Bank, ACPR, Banque de France and France Stratégie.</p>
+      <p>I hold a PhD in Economics from Université Paris-Dauphine PSL. My doctoral research studies why prudential regulation can fall short because of tool design, strategic responses and gaps in information.</p>
+      <p class="about-links">
+        <a class="text-link" href="#experience">Experience <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="#education">Education <span aria-hidden="true">↓</span></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Career</p>
+        <h2 id="experience-title">Experience</h2>
+      </div>
+    </div>
+    <div class="timeline">
+      <article class="timeline-item">
+        <p class="timeline-date">Jan 2025 — present</p>
+        <div>
+          <h3><a href="https://www.ecb.europa.eu/">European Central Bank</a></h3>
+          <p class="job-title">Financial Stability Expert · DG-HOL/STE (2026–present); DG-MF/STM (2025)</p>
+          <p>In DG-MF/STM, I worked on system-wide liquidity stress testing, liquidity management tools for non-bank financial institutions, and cross-sector risk analysis with ESMA on central counterparties and banks. This work contributed to ECB Financial Stability Review analysis and the Macroprudential Stress Test Extension Report. Since joining DG-HOL/STE, I have been developing automated stress-testing methods and examining bank resilience across macro-financial and geopolitical risk scenarios.</p>
         </div>
-        <div class="container mt-4 text-center bold_font1 text-white"> Antoine Baena</div>
+      </article>
+      <article class="timeline-item">
+        <p class="timeline-date">Apr 2023 — Dec 2024</p>
+        <div>
+          <h3><a href="https://acpr.banque-france.fr/">ACPR</a></h3>
+          <p class="job-title">Banking Risk Expert</p>
+          <p>I contributed to joint European guidelines on ESG stress testing, the EBA market-risk methodology aligned with FRTB, and discussions on EU-wide and climate stress tests. I also worked with the BIS Global Stress Test group and supported international stress-testing initiatives. My research on countercyclical capital requirements received the <strong>Best PhD Paper</strong> award at the Eurofidai-ESSEC Paris December Meeting in 2023.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <p class="timeline-date">Jun 2020 — Mar 2023</p>
+        <div>
+          <h3><a href="https://www.banque-france.fr/">Banque de France</a></h3>
+          <p class="job-title">Macroprudential Economist</p>
+          <p>I prepared quarterly analysis on France’s countercyclical capital buffer (CCyB), contributed to the implementation of the country’s first systemic risk buffer (SyRB), and prepared policy analysis for national and European financial-stability discussions. I also co-authored research on swing pricing and investment-fund flows during the Covid-19 crisis.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <p class="timeline-date">Feb 2018 — Apr 2020</p>
+        <div>
+          <h3><a href="https://www.strategie.gouv.fr/">France Stratégie</a></h3>
+          <p class="job-title">Economist · French Prime Minister’s strategic planning entity</p>
+          <p>I produced policy analysis and public reports on topics including R&amp;D tax credits, digital public services and entrepreneurship. My research on businesses founded by senior entrepreneurs used microeconometric methods, including a Heckman selection model. I also helped design the financing and European risk-sharing plan for a €750 million income-contingent loan initiative.</p>
+        </div>
+      </article>
+    </div>
+  </section>
 
-        <div class="mb-4 mt-4 horizontal_border" style=""></div>
-        <div class="container text-center bold_font2 text-white mb-3">Research Economist</div>
-
-        <div class = "mt-5 stick_bottom"  style="background-color: rgb(255, 255, 255)">
-          <div class="container pt-3 pb-3" style = "text-align: center">
-            <a href="https://www.linkedin.com/in/antoinebaena/" ><i class="bi bi-linkedin mx-3" style="font-size:20px"></i></a>
-            <a href="mailto: antoine.baena@banque-france.fr" ><i class="bi bi-envelope mx-3" style="font-size:22px"></i></a>
+  <section class="section split-section" id="education" aria-labelledby="education-title">
+    <div class="section-intro">
+      <p class="eyebrow">Studies</p>
+      <h2 id="education-title">Education</h2>
+    </div>
+    <div class="section-body education-list">
+      <article class="education-item">
+        <p class="timeline-date">2025</p>
+        <h3>PhD in Economics</h3>
+        <p><a href="https://dauphine.psl.eu/">Université Paris-Dauphine PSL</a> · Advisors: Serge Darolles and Sylvain Benoit</p>
+        <p><em>Determinants of Regulatory Prudential Efficiency: Evidence from Swing Pricing, Capital Requirements, and Green Finance</em></p>
+        <details class="inline-details">
+          <summary>Thesis overview</summary>
+          <div class="article-content">
+            <p>The thesis examines how tool design, strategic responses and information constraints affect prudential regulation. It studies the limits of swing pricing when capped, banks’ incentives to report lower risk after capital requirements rise, and how gaps in climate-risk information can constrain the pricing of loans and the effect of climate regulation.</p>
           </div>
+        </details>
+      </article>
+      <article class="education-item">
+        <p class="timeline-date">2020</p>
+        <h3>Master’s in Economics</h3>
+        <p>ENSAE Paris · Quantitative economics, with a specialisation in machine learning for economics</p>
+        <p>For my thesis at the Institut Louis Bachelier and Banque de France, supervised by Jean Boissinot, I used non-negative matrix factorisation and clustering to develop a multidimensional indicator of financial and economic conditions.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Selected papers</p>
+        <h2 id="research-title">Research</h2>
+      </div>
+      <span class="section-note">Working papers and research</span>
+    </div>
+    <div class="research-list">
+      {% assign papers = site.research | sort: "date" | reverse %}
+      {% for paper in papers %}
+      <article class="research-card">
+        <div class="research-meta">
+          <span>{% if paper.year %}{{ paper.year }}{% else %}{{ paper.date | date: "%Y" }}{% endif %}</span>
+          <span>{{ paper.status | default: "Working paper" }}</span>
+        </div>
+        <div class="research-main">
+          <h3>{{ paper.title }}</h3>
+          {% if paper.authors %}
+          <p class="byline">
+            With {% for author in paper.authors %}{% if author.url %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+          </p>
+          {% endif %}
+          <p class="summary">{{ paper.content | markdownify | strip_html | truncatewords: 48 }}</p>
+          <details class="inline-details">
+            <summary>Abstract, figures and presentations</summary>
+            <div class="article-content">{{ paper.content | markdownify }}</div>
+            {% if paper.figure %}
+            <figure class="research-figure">
+              <img src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
+            </figure>
+            {% endif %}
+            <div class="research-links">
+              {% if paper.paper_url %}<a href="{{ paper.paper_url | relative_url }}">Paper PDF</a>{% endif %}
+              {% if paper.poster_url %}<a href="{{ paper.poster_url | relative_url }}">Poster PDF</a>{% endif %}
+            </div>
+            {% if paper.conferences %}
+            <p class="presentation-label">Selected presentations</p>
+            <ul class="conference-list">
+              {% for conference in paper.conferences %}
+              <li><a href="{{ conference.url }}">{{ conference.name }}</a></li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </details>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="other-publications">
+      <p class="eyebrow">Other publications</p>
+      <ul class="publication-list">
+        <li><a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-rapport-benefices_autonomie_numerique-12072018_0.pdf">Les bénéfices d’une meilleure autonomie numérique</a><span>France Stratégie working paper · 2018 · With Chakir Rachiq</span></li>
+        <li><a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2020-na87-createursdentreprise-avril.pdf">Création d’entreprise : de la volonté au passage à l’acte</a><span>France Stratégie analysis note · 2020 · With Alain Trannoy and Christel Gilles</span></li>
+        <li><a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2022-dt-seniors-creation-entreprises-26octobre.pdf">Quelle performance des entreprises créées par les seniors ?</a><span>France Stratégie working paper · 2022 · With Alain Trannoy, Christel Gilles, Léa Flamand and Manal Tannani</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Main project</p>
+        <h2 id="projects-title">EconWIP</h2>
+      </div>
+      <a class="text-link" href="https://www.econwip.eu/">Visit EconWIP <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="project-feature">
+      <div class="project-monogram" aria-hidden="true">EW</div>
+      <div>
+        <p class="eyebrow">Economics Work in Progress</p>
+        <h3>A clearer view of research before publication.</h3>
+        <p>EconWIP tracks economics research presented at academic and policy conferences, bringing together working papers, conference programmes and upcoming calls. I built a dedicated European Central Bank profile to help explore where ECB economists present their work and what they are researching.</p>
+        <a class="button button-primary" href="https://www.econwip.eu/">Explore EconWIP <span aria-hidden="true">↗</span></a>
       </div>
     </div>
+  </section>
 
-    <div class="col-md-7 col-sm-12 small_container_c_r pt-4 pb-4">
-      <div class="container">
-        <div class="title_font1">Banque de France</div>
-          <p style="text-align: justify"> I am an economist in the Macroprudential Policy Division - Financial Stability Directorate at the Banque de France.</p>
-          <p style="text-align: justify"> Currently, my main focus is to study risks to financial stability arising from the investment funds, banking and corporate sectors.</p>
-          <div class="title_font1 pt-4">Paris Dauphine University</div>
-          <p style="text-align: justify"> I am also a PhD Candidate in Economics with research interests in financial stability. I am particularly interested in topics related to the effectiveness of financial risk regulation and the contagion of corporate risk.</p>
-        </div>
-        <div class="container pt-4">
-          <a class="btn btn-primary" href="https://github.com/AntoineBaena/AntoineBaena.github.io/raw/main/resume_antoine_baena_2024.pdf">Resume</a>
-          <a class="btn btn-outline-primary" href="https://scholar.google.com/citations?user=SmjQwb8AAAAJ&hl=fr&oi=ao">Google scholar</a>
-        </div>
-      </div>
-      
-    </div>
-  </div>
-
-  <!-- EXPERIENCE -->
-  <div class="container-fluid pt-5 pb-5" style="background-color:rgb(247, 245, 243)">
-    <div class="container mb-5 title_font0 container_caroussel">
-      <div class="row mb-4 mt-4">
-        <p>Experience</p>
-        <div class="col-2">
-          <div class="horizontal_border2" style=""></div>
-        </div>
-        <div class="col-10"></div>
+  <section class="section writing-section" id="writing" aria-labelledby="writing-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Notes and updates</p>
+        <h2 id="writing-title">Writing</h2>
       </div>
     </div>
-    <div class="container container_caroussel">
-      <div class="row">
-
-        <div class="col-md-4 spacing_mobile">
-          <a href="https://acpr.banque-france.fr/" class="bold_font0"> ACPR </a>
-          <p class="text_content"> April 2024 - Present </p>
-          <p> Banking Risk Analysis Department - I conducted various internal stress tests and helped design the future European climate stress test to be conducted by the EBA. </p>
+    <div class="writing-list">
+      {% assign notes = site.writing | sort: "date" | reverse %}
+      {% for note in notes %}
+      <article class="writing-card">
+        <div class="writing-meta">
+          <time datetime="{{ note.date | date_to_xmlschema }}">{{ note.date | date: "%b %d, %Y" }}</time>
+          {% if note.tags %}<span>{{ note.tags | join: " · " }}</span>{% endif %}
         </div>
-        
-        <div class="col-md-4 spacing_mobile">
-          <a href="https://www.banque-france.fr/" class="bold_font0"> Banque de France</a>
-          <p class="text_content"> June 2020 - March 2023 </p>
-          <p>Macroprudential Policy Department - I contributed to set up France's first systemic risk buffer (sSyRB) and to the revision of the model used to define the appropriate CCyB level </p>
-        </div>
-        
-        <div class="col-md-4 spacing_mobile">
-          <a href="https://www.strategie.gouv.fr/" class="bold_font0"> France Stratégie</a>
-          <p class="text_content"> February 2018 - April 2020 </p>
-          <p>Think tank of the Prime Minister, Economics Division - I designed and implemented econometric models to analyse public policies about innovation and start-ups.</p>
-        </div>
-        
-      </div>
+        <h3>{{ note.title }}</h3>
+        {% if note.summary %}<p class="summary">{{ note.summary }}</p>{% endif %}
+        <details class="inline-details">
+          <summary>Read note</summary>
+          <div class="article-content">{{ note.content | markdownify }}</div>
+        </details>
+      </article>
+      {% endfor %}
     </div>
-  </div>
-
-  <!-- Education-->
-  <div class="container-fluid pt-5 pb-5">
-    <div class="container mb-5 title_font0 container_caroussel">
-      <div class="row mb-4 mt-4">
-        <p>Education</p>
-        <div class="col-2">
-          <div class="horizontal_border2" style=""></div>
-        </div>
-        <div class="col-10"></div>
-      </div>
-    </div>
-    <div class="container container_caroussel">
-      <!-- Example row of columns -->
-      <div class="row">
-        <div class="col-md-6 spacing_mobile">
-          <a href="https://dauphine.psl.eu/formations/doctorat" class="bold_font0"> Paris Dauphine University</a>
-          <p class="text_content"> 2021 - 2024 (expected) </p>
-          <p>PhD in Economics</p>
-          <p>Thesis directors: <a href="https://sites.google.com/site/sylvainbenoit87/research">Sylvain Benoit</a> and <a href="https://www.linkedin.com/in/serge-darolles-b7303019/?originalSubdomain=fr">Serge Darolles</a>.</p>
-        </div>
-        <div class="col-md-6 ">
-          <a href="https://www.ensae.fr/" class="bold_font0"> ENSAE - Polytechnic Institute</a>
-          <p class="text_content"> 2020 </p>
-          <p>Master degree in quantitative economics.</p>
-          <p>Master thesis in collaboration with <a href="https://www.institutlouisbachelier.org/">Institut Louis Bachelier</a>.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Publications and working papers -->
-  <div class="container-fluid pt-5 pb-5" style="background-color:rgb(247, 245, 243)">
-    <div class="container mb-5 title_font0 container_caroussel">
-      <div class="row mb-4 mt-4">
-        <p>Publications and working papers</p>
-        <div class="col-2">
-          <div class="horizontal_border2" style=""></div>
-        </div>
-        <div class="col-10"></div>
-      </div>
-    </div>
-
-    <div class="container mb-5 container_caroussel">
-      <div class="row bg-white shadow-lg pt-5 pb-5 pr-5">
-        <div class="col-lg-7 col-sm-12 col-md-12">
-          <div class="container title_font2"> Swing pricing and flow dynamics in light of the Covid-19 crisis</div>
-          <div class="container pt-1" style="color: #003459"> Co-authors: <a class="badge alert-primary" href="https://sites.google.com/site/thomasjcgarcia/home">Thomas Garcia</a></div>
-          <div class="container pt-1" style="color: #003459"> 2022 - Working paper</div>
-          <div class="container pt-3">
-            <p style="text-align: justify"> Swing pricing is a recent liquidity management tool designed to reallocate the liquidity cost from remaining to transacting investors. We study its impact on French investment funds' financial stability in light of the Covid-19 crisis.
-We find that swing pricing had only a limited impact on fund stability during the financial turmoil. Our study highlights two new underlying mechanisms that explain this result.
-First, constraints on the activation and intensity of swing pricing decrease its stabilizing effect. Second, it suffers from a stigma effect: we observe a deterioration of inflows during systemic stress as well as a flight of investors immediately after the implementation.
-However, we highlight a strong stabilizing effect in the absence of constraints or when the portfolio restructuring cost is high.
-We thus conclude that while swing pricing has the potential to increase financial stability, its calibration is crucial to ensure that the stabilizing effect offsets the stigma effect. </p>
-          </div>
-          <div class="container pt-3">
-            <a class="btn btn-primary" href="https://github.com/AntoineBaena/AntoineBaena.github.io/raw/main/swing_pricing_paper_2022_05_07.pdf">Article</a>
-            <a class="btn btn-outline-primary" href="https://github.com/AntoineBaena/AntoineBaena.github.io/raw/main/swing_pricing_poster_2022_05_07.pdf">Poster</a>
-          </div>
-        </div>
-        <div class="col-lg-5 col-sm-12 col-md-12 container_plot">
-          <img src="a_flow.png" class="image_plot" alt=swing pricing impact">
-        </div>
-
-        <div class="container_conferences">
-          Presented at:
-          <a class="badge rounded-pill bg-secondary" href="https://jma2022.sciencesconf.org/">38<sup>th</sup> JMA 2022, Rennes</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.esma.europa.eu/">ESMA Seminar, Paris</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.suomenpankki.fi/en/financial-stability/events/2022-sra-conference-on-systemic-risk-analytics/">RiskLab/BoF/ESRB Conference 2022, Helsinki</a>
-          <a class="badge rounded-pill bg-secondary" href="https://affi2022.eventsadmin.com/Home/Welcome">38<sup>th</sup> AFFI 2022, Saint-Malo</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.fsb.org/2022/04/call-for-papers-vulnerabilities-from-liquidity-mismatch-in-open-ended-funds-and-policies-to-address-them/">FSB conference</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.economie.gouv.fr/hcsf/hcsf-organisation-membres">HCSF seminar, Paris</a>
-          <a class="badge rounded-pill bg-secondary" href="https://beta-economics.fr/evenements/seminaire-nancy-thomas-garcia-banque-de-france/">BETA seminar, Nancy</a>
-        </div>
-        
-      </div>
-    </div>
-
-    <div class="container mb-5 container_caroussel">
-      <div class="row bg-white shadow-lg pt-5 pb-5 pr-5">
-        <div class="col-lg-7 col-sm-12 col-md-12">
-          <div class="container title_font2"> From Granular Credit Risk to Credit Supply: The Probability of Default Channel</div>
-          <div class="container pt-1" style="color: #003459"> Co-authors:
-            <a class="badge alert-primary" href="https://www.linkedin.com/in/julien-idier-87221121/">Julien Idier</a>
-            <a class="badge alert-primary" href="https://www.linkedin.com/in/aur%C3%A9lien-espic-86a25819b">Aurélien Espic</a>
-          </div>
-          <div class="container pt-1" style="color: #003459"> 2022 - Working paper</div>
-          <div class="container pt-3">
-            <p style="text-align: justify"> We combine firm level data on balance sheets with Anacredit (Euro Area credit register for non-financial corporations) to investigate how idiosyncratic firm shocks affect bank portfolio credit risk and the aggregate credit supply. We show that the uncertainty bank face when setting single-name probability of default (PD) affects the level of risks of bank portfolios and the aggregate credit supply due to spillovers across firms. This effect is stronger when bank portfolio concentration is high given the presence of granular borrowers and when banks have low capital ratios. Firms with small loan shares in bank portfolios are the most affected by (indirect) credit restrictions. It implies that macroprudential authorities should be proactive in limiting portfolio concentration especially when bank capital ratios are low. Focusing on the Covid crisis, we also show that despite the activation of state-guaranteed loans, this PD channel of transmission was still at work, but with a lower intensity.  </p>
-          </div>
-          <div class="container pt-3">
-            <a class="btn btn-primary" href="https://github.com/AntoineBaena/AntoineBaena.github.io/raw/main/pd_channel_paper_2022_05_07.pdf">Article</a>
-          </div>
-        </div>
-        <div class="col-lg-5 col-sm-12 col-md-12 container_plot">
-          <img src="pge_v2.png" class="image_plot" alt="amount of PGE in France">
-        </div>
-
-        <div class="container_conferences">
-          Presented at:
-          <a class="badge rounded-pill bg-secondary" href="https://www.afse.fr/fr/news/call-for-papers-afse-2022-annual-congress-2113">70<sup>th</sup> AFSE 2022, Dijon</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.suomenpankki.fi/en/financial-stability/events/2022-sra-conference-on-systemic-risk-analytics/">RiskLab/BoF/ESRB Conference 2022</a>
-          <a class="badge rounded-pill bg-secondary" href="https://iaae2022.org/">IAAE 2022, London</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.eea-esem-congresses.org/">37<sup>th</sup> EEA 2022, Milano</a>
-          <a class="badge rounded-pill bg-secondary" href="https://economix.fr/colloques-et-worksho/21me-journe-dconomtrie-dveloppements-rcents-de-leconomtrie-applique-la-finance/">21<sup>th</sup>Econometrics day - EconomiX, Paris</a>
-          <a class="badge rounded-pill bg-secondary" href="https://www.economie.gouv.fr/hcsf/hcsf-organisation-membres">HCSF seminar</a>
-                                                                                                                       
-        </div>
-
-      </div>
-    </div>
-   
-    <!-- PERSONAL PROJECTS -->
-      <div class="container mb-5 title_font0 container_caroussel">
-        <div class="row mb-4 mt-4">
-          <p>Work in progress</p>
-          <div class="col-2">
-            <div class="horizontal_border2" style=""></div>
-          </div>
-          <div class="col-10"></div>
-        </div>
-       </div>
-
-      <div class="container mb-5 container_caroussel">
-        <div class="row bg-white shadow-lg pt-5 pb-5">
-          <div class="container px-5 pt-3">
-            <ul>
-              <li> Cross-border spillovers and indirect effects of capital requirements</li>
-          </ul>
-          </div>
-        </div>
-      </div>
-     
-                                        
-    <!-- POLICY PUBLICATION -->
-    <div class="container mb-5 title_font0 container_caroussel">
-      <div class="row mb-4 mt-4">
-        <p>Other publications</p>
-        <div class="col-2">
-          <div class="horizontal_border2" style=""></div>
-        </div>
-        <div class="col-10"></div>
-      </div>
-     </div>
-
-      <div class="container mb-5 container_caroussel">
-        <div class="row bg-white shadow-lg pt-5 pb-5">
-          <div class="container px-5 pt-3">
-            <ul>
-              <li> <a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-rapport-benefices_autonomie_numerique-12072018_0.pdf">Les bénéﬁces d’une meilleure autonomie numérique. France Stratégie working paper (2018) </a> 
-              <br> Co-authors: <a class="badge alert-primary" href="https://www.linkedin.com/in/chakir-rachiq-331512133/">Chakir Rachiq</a> </li> <br>
-              <li> <a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2020-na87-createursdentreprise-avril.pdf">Création d’entreprise: de la volonté au passage à l'acte. France Stratégie analysis note (2020)</a> 
-              <br> Co-authors: <a class="badge alert-primary" href="https://www.amse-aixmarseille.fr/fr/membres/trannoy">Alain Trannoy</a> <a class="badge alert-primary" href="https://www.strategie.gouv.fr/membres/christel-gilles">Christel Gilles</a> </li> <br>
-              <li> <a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2022-dt-seniors-creation-entreprises-26octobre.pdf">Quelle performance des entreprises créées par les seniors?. France Stratégie working paper (2022)</a> 
-              <br> Co-authors: <a class="badge alert-primary" href="https://www.amse-aixmarseille.fr/fr/membres/trannoy">Alain Trannoy</a> <a class="badge alert-primary" href="https://www.strategie.gouv.fr/membres/christel-gilles">Christel Gilles</a> <a class="badge alert-primary" href="https://www.linkedin.com/in/l%C3%A9a-flamand-267aa3115/">Léa Flamand</a> <a class="badge alert-primary" href="https://www.linkedin.com/in/manal-tannani-449016121/">Manal Tannani</a> </li> <br>
-          </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-    <!-- PERSONAL PROJECTS -->
-
-
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
-
-  </body>
-</html>
+  </section>
+</main>
