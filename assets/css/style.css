@@ -116,8 +116,17 @@ main {
   text-transform: uppercase;
 }
 
-.brand-signature-dot {
-  color: var(--accent);
+.brand-signature-dot,
+.hero h1 .accent-period {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 0;
+  background-color: var(--accent);
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
 }
 
 .brand-mark {
@@ -136,7 +145,7 @@ main {
   font-weight: 800;
   letter-spacing: -0.12em;
   line-height: 1;
-  transition: width 1.8s linear;
+  transition: width 1.8s steps(9, end);
   white-space: nowrap;
 }
 
@@ -145,10 +154,7 @@ main {
   width: 0;
   overflow: hidden;
   content: "€€€€€€€€€";
-  opacity: 0;
-  transform: translateX(-0.15em) scaleX(0.7);
-  transform-origin: left center;
-  transition: width 1.8s linear, opacity 300ms ease, transform 1.8s linear;
+  transition: width 1.8s steps(9, end);
   white-space: nowrap;
 }
 
@@ -160,8 +166,6 @@ main {
 .site-brand:hover .brand-mark::after,
 .site-brand:focus-visible .brand-mark::after {
   width: 5.3em;
-  opacity: 1;
-  transform: translateX(0) scaleX(1);
 }
 
 .site-context span:first-child {
@@ -256,10 +260,6 @@ p {
   line-height: 0.92;
   text-transform: uppercase;
   white-space: normal;
-}
-
-.hero h1 .accent-period {
-  color: var(--accent);
 }
 
 .listing-header h1,
