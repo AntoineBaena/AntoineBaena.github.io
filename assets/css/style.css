@@ -106,6 +106,7 @@ main {
 
 .site-brand {
   display: inline-flex;
+  flex: 0 0 18rem;
   align-items: center;
   gap: 0.75rem;
   color: var(--ink);
@@ -890,6 +891,23 @@ p {
   font-size: 0.88rem;
 }
 
+@media (max-width: 480px) {
+  .site-brand > span:last-child {
+    transition: opacity var(--duration-fast) ease;
+  }
+
+  .site-brand:hover > span:last-child,
+  .site-brand:focus-visible > span:last-child {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-header .nav-cta {
+    padding-inline: 0.65rem;
+  }
+}
+
 @media (max-width: 720px) {
   .site-header,
   .site-footer,
@@ -898,19 +916,28 @@ p {
   }
 
   .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand cta"
+      "nav nav";
     min-height: 0;
-    flex-wrap: wrap;
     gap: 0.8rem 1rem;
     padding-block: 0.8rem;
   }
 
   .site-brand {
+    grid-area: brand;
     flex: 1 1 auto;
+    min-width: 0;
+    white-space: nowrap;
   }
 
   .site-nav {
-    order: 3;
-    flex-basis: 100%;
+    grid-area: nav;
+    order: 0;
+    flex-basis: auto;
+    width: 100%;
     justify-content: space-between;
     gap: 0.8rem;
     overflow-x: auto;
@@ -918,7 +945,8 @@ p {
   }
 
   .nav-cta {
-    margin-left: auto;
+    grid-area: cta;
+    margin-left: 0;
     min-height: 40px;
     padding: 0.5rem 0.9rem;
   }
