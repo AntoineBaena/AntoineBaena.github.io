@@ -7,8 +7,8 @@ permalink: /
 <main>
   <section class="hero" aria-labelledby="intro-title">
     <div class="hero-copy">
-      <p class="eyebrow">Financial stability · Economics</p>
-      <h1 id="intro-title">Antoine Baena</h1>
+      <p class="eyebrow">00 / Financial stability · Economics</p>
+      <h1 id="intro-title"><span>Antoine</span><span>Baena</span></h1>
       <p class="hero-lede">I study how risks build and travel across the financial system.</p>
       <p class="hero-description">
         I am a Financial Stability Expert at the European Central Bank, working on system-wide stress testing, macroprudential policy and the links between banks and non-bank financial institutions.
@@ -26,8 +26,11 @@ permalink: /
       </div>
     </div>
     <aside class="hero-note" aria-label="Current position">
-      <img class="portrait" src="{{ '/assets/images/picture_antoine.jpeg' | relative_url }}" alt="Portrait of Antoine Baena">
-      <p class="eyebrow">Current role</p>
+      <figure class="specimen-figure">
+        <img class="portrait" src="{{ '/assets/images/picture_antoine.jpeg' | relative_url }}" alt="Portrait of Antoine Baena">
+        <figcaption class="specimen-caption"><span>Fig. 01</span><span>Antoine Baena / Profile</span></figcaption>
+      </figure>
+      <p class="eyebrow">Current role / 2026</p>
       <h2>Financial Stability Expert</h2>
       <p>European Central Bank<br>DG-HOL/STE · Since 2026</p>
       <a href="https://www.ecb.europa.eu/">European Central Bank <span aria-hidden="true">↗</span></a>
@@ -36,7 +39,7 @@ permalink: /
 
   <section class="section split-section" id="about" aria-labelledby="about-title">
     <div class="section-intro">
-      <p class="eyebrow">About</p>
+      <p class="eyebrow">01 / Profile</p>
       <h2>Connecting financial stability research with policy.</h2>
     </div>
     <div class="section-body">
@@ -52,12 +55,13 @@ permalink: /
   <section class="section" id="experience" aria-labelledby="experience-title">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Career</p>
+        <p class="eyebrow">02 / Career</p>
         <h2 id="experience-title">Experience</h2>
       </div>
     </div>
     <div class="timeline">
       <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">01</span>
         <p class="timeline-date">Jan 2025 — present</p>
         <div>
           <h3><a href="https://www.ecb.europa.eu/">European Central Bank</a></h3>
@@ -66,6 +70,7 @@ permalink: /
         </div>
       </article>
       <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">02</span>
         <p class="timeline-date">Apr 2023 — Dec 2024</p>
         <div>
           <h3><a href="https://acpr.banque-france.fr/">ACPR</a></h3>
@@ -74,6 +79,7 @@ permalink: /
         </div>
       </article>
       <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">03</span>
         <p class="timeline-date">Jun 2020 — Mar 2023</p>
         <div>
           <h3><a href="https://www.banque-france.fr/">Banque de France</a></h3>
@@ -82,6 +88,7 @@ permalink: /
         </div>
       </article>
       <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">04</span>
         <p class="timeline-date">Feb 2018 — Apr 2020</p>
         <div>
           <h3><a href="https://www.strategie.gouv.fr/">France Stratégie</a></h3>
@@ -94,7 +101,7 @@ permalink: /
 
   <section class="section split-section" id="education" aria-labelledby="education-title">
     <div class="section-intro">
-      <p class="eyebrow">Studies</p>
+      <p class="eyebrow">03 / Studies</p>
       <h2 id="education-title">Education</h2>
     </div>
     <div class="section-body education-list">
@@ -122,7 +129,7 @@ permalink: /
   <section class="section" id="research" aria-labelledby="research-title">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Selected papers</p>
+        <p class="eyebrow">04 / Selected papers</p>
         <h2 id="research-title">Research</h2>
       </div>
       <span class="section-note">Working papers and research</span>
@@ -132,6 +139,7 @@ permalink: /
       {% for paper in papers %}
       <article class="research-card">
         <div class="research-meta">
+          <span class="catalog-index">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
           <span>{% if paper.year %}{{ paper.year }}{% else %}{{ paper.date | date: "%Y" }}{% endif %}</span>
           <span>{{ paper.status | default: "Working paper" }}</span>
         </div>
@@ -182,7 +190,7 @@ permalink: /
   <section class="section" id="projects" aria-labelledby="projects-title">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Main project</p>
+        <p class="eyebrow">05 / Main project</p>
         <h2 id="projects-title">EconWIP</h2>
       </div>
       <a class="text-link" href="https://www.econwip.eu/">Visit EconWIP <span aria-hidden="true">↗</span></a>
@@ -201,7 +209,7 @@ permalink: /
   <section class="section writing-section" id="writing" aria-labelledby="writing-title">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Notes and updates</p>
+        <p class="eyebrow">06 / Notes and updates</p>
         <h2 id="writing-title">Writing</h2>
       </div>
     </div>
@@ -209,6 +217,7 @@ permalink: /
       {% assign notes = site.writing | sort: "date" | reverse %}
       {% for note in notes %}
       <article class="writing-card">
+        <span class="writing-index" aria-hidden="true">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
         <div class="writing-meta">
           <time datetime="{{ note.date | date_to_xmlschema }}">{{ note.date | date: "%b %d, %Y" }}</time>
           {% if note.tags %}<span>{{ note.tags | join: " · " }}</span>{% endif %}

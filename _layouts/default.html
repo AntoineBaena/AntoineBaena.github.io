@@ -21,21 +21,27 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
+      {% if page.title == "Home" %}
+      <div class="site-context">
+        <span>Financial stability · Economics</span>
+        <span>Frankfurt, Germany</span>
+      </div>
+      {% else %}
       <a class="site-brand" href="{{ '/' | relative_url }}">Antoine Baena<span>.</span></a>
+      {% endif %}
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}#about">About</a>
-        <a href="{{ '/' | relative_url }}#experience">Experience</a>
+        <a href="{{ '/' | relative_url }}#writing"{% if page.layout == "writing" %} aria-current="page"{% endif %}>Writing</a>
+        <a href="{{ '/' | relative_url }}#experience">Work</a>
         <a href="{{ '/' | relative_url }}#research">Research</a>
-        <a href="{{ '/' | relative_url }}#writing">Writing</a>
-        <a href="{{ '/' | relative_url }}#projects">EconWIP</a>
+        <a href="{{ '/' | relative_url }}#about">About</a>
       </nav>
+      <a class="nav-cta" href="mailto:antoine.baena@ecb.europa.eu">Contact <span aria-hidden="true">↗</span></a>
     </header>
     <div id="main-content" tabindex="-1">
       {{ content }}
     </div>
     <footer class="site-footer">
-      <a class="site-brand" href="{{ '/' | relative_url }}">Antoine Baena<span>.</span></a>
-      <p>Financial Stability Expert · European Central Bank</p>
+      <p class="footer-copyright">© {{ site.time | date: "%Y" }} Antoine Baena · Financial stability</p>
       <div class="footer-links">
         <a href="mailto:antoine.baena@ecb.europa.eu">Email</a>
         <a href="https://www.linkedin.com/in/antoinebaena/">LinkedIn</a>
