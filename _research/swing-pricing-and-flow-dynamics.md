@@ -6,6 +6,10 @@ status: Working paper
 authors:
   - name: Thomas Garcia
     url: https://sites.google.com/site/thomasjcgarcia/home
+tags:
+  - LIPPER
+  - Centralised Securities Database (CSDB)
+  - Eikon
 paper_url: /assets/papers/swing_pricing_paper_2022_05_07.pdf
 poster_url: /assets/papers/swing_pricing_poster_2022_05_07.pdf
 publication_url: https://publications.banque-france.fr/sites/default/files/medias/documents/wp914.pdf

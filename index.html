@@ -119,28 +119,31 @@ permalink: /
     </section>
   </section>
 
-  <section class="section split-section" id="education" aria-labelledby="education-title">
-    <div class="section-intro">
-      <h2 id="education-title">Education</h2>
+  <section class="section" id="education" aria-labelledby="education-title">
+    <div class="section-heading">
+      <div>
+        <h2 id="education-title">Education</h2>
+      </div>
     </div>
-    <div class="section-body education-list">
-      <article class="education-item">
+    <div class="timeline">
+      <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">01</span>
         <p class="timeline-date">2025</p>
-        <h3>PhD in Economics</h3>
-        <p><a href="https://dauphine.psl.eu/">Université Paris-Dauphine PSL</a> · Advisors: Serge Darolles and Sylvain Benoit</p>
-        <p><em><a href="https://theses.fr/2025UPSLD061">Determinants of Prudential Regulation Efficiency: Evidence from Swing Pricing, Capital Requirements, and Green Finance</a></em></p>
-        <details class="inline-details">
-          <summary>Thesis overview</summary>
-          <div class="article-content">
-            <p>The thesis examines how tool design, strategic responses and information constraints affect prudential regulation. It studies the limits of swing pricing when capped, banks’ incentives to report lower risk after capital requirements rise, and how gaps in climate-risk information can constrain the pricing of loans and the effect of climate regulation.</p>
-          </div>
-        </details>
+        <div>
+          <h3>PhD in Economics</h3>
+          <p><a href="https://dauphine.psl.eu/">Université Paris-Dauphine PSL</a> · Advisors: Serge Darolles and Sylvain Benoit</p>
+          <p><em><a href="https://theses.fr/2025UPSLD061" target="_blank" rel="noopener noreferrer">Determinants of Prudential Regulation Efficiency: Evidence from Swing Pricing, Capital Requirements, and Green Finance</a></em></p>
+          <p><strong>Thesis overview.</strong> The thesis examines how tool design, strategic responses and information constraints affect prudential regulation. It studies the limits of swing pricing when capped, banks’ incentives to report lower risk after capital requirements rise, and how gaps in climate-risk information can constrain the pricing of loans and the effect of climate regulation.</p>
+        </div>
       </article>
-      <article class="education-item">
+      <article class="timeline-item">
+        <span class="timeline-index" aria-hidden="true">02</span>
         <p class="timeline-date">2020</p>
-        <h3>Master’s in Economics</h3>
-        <p>ENSAE Paris · Quantitative economics, with a specialisation in machine learning for economics</p>
-        <p>For my thesis at the Institut Louis Bachelier and Banque de France, supervised by Jean Boissinot, I used non-negative matrix factorisation and clustering to develop a multidimensional indicator of financial and economic conditions.</p>
+        <div>
+          <h3>Master’s in Economics</h3>
+          <p>ENSAE Paris · Quantitative economics, with a specialisation in machine learning for economics</p>
+          <p>For my thesis at the Institut Louis Bachelier and Banque de France, supervised by Jean Boissinot, I used non-negative matrix factorisation and clustering to develop a multidimensional indicator of financial and economic conditions.</p>
+        </div>
       </article>
     </div>
   </section>
@@ -162,35 +165,35 @@ permalink: /
           <span>{{ paper.status | default: "Working paper" }}</span>
         </div>
         <div class="research-main">
-          <h3>{{ paper.title }}</h3>
+          {% if paper.paper_url %}
+          <h3><a href="{{ paper.paper_url | relative_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title | escape }}</a></h3>
+          {% else %}
+          <h3>{{ paper.title | escape }}</h3>
+          {% endif %}
           {% if paper.authors %}
           <p class="byline">
             With {% for author in paper.authors %}{% if author.url %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
           </p>
           {% endif %}
-          <p class="summary">{{ paper.content | markdownify | strip_html | truncatewords: 48 }}</p>
-          <details class="inline-details">
-            <summary>Abstract, figures and presentations</summary>
-            <div class="article-content">{{ paper.content | markdownify }}</div>
-            {% if paper.figure %}
-            <figure class="research-figure">
-              <img src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
-            </figure>
-            {% endif %}
-            <div class="research-links">
-              {% if paper.paper_url %}<a href="{{ paper.paper_url | relative_url }}">Paper PDF</a>{% endif %}
-              {% if paper.publication_url %}<a href="{{ paper.publication_url }}">Official publication</a>{% endif %}
-              {% if paper.poster_url %}<a href="{{ paper.poster_url | relative_url }}">Poster PDF</a>{% endif %}
-            </div>
-            {% if paper.conferences %}
-            <p class="presentation-label">Selected presentations</p>
-            <ul class="conference-list">
-              {% for conference in paper.conferences %}
-              <li><a href="{{ conference.url }}">{{ conference.name }}</a></li>
-              {% endfor %}
-            </ul>
-            {% endif %}
-          </details>
+          {% if paper.tags %}
+          <ul class="tag-list research-tags" aria-label="Data sources">
+            {% for tag in paper.tags %}<li>{{ tag | escape }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+          <div class="article-content">{{ paper.content | markdownify }}</div>
+          <div class="research-links">
+            {% if paper.paper_url %}<a href="{{ paper.paper_url | relative_url }}" target="_blank" rel="noopener noreferrer">Paper PDF</a>{% endif %}
+            {% if paper.publication_url %}<a href="{{ paper.publication_url | escape }}" target="_blank" rel="noopener noreferrer">Official publication</a>{% endif %}
+            {% if paper.poster_url %}<a href="{{ paper.poster_url | relative_url }}" target="_blank" rel="noopener noreferrer">Poster PDF</a>{% endif %}
+          </div>
+          {% if paper.conferences %}
+          <p class="presentation-label">Selected presentations</p>
+          <ul class="conference-list">
+            {% for conference in paper.conferences %}
+            <li><a href="{{ conference.url | escape }}">{{ conference.name | escape }}</a></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
         </div>
       </article>
       {% endfor %}
@@ -198,9 +201,10 @@ permalink: /
     <div class="other-publications">
       <p class="eyebrow">Other publications</p>
       <ul class="publication-list">
-        <li><a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-rapport-benefices_autonomie_numerique-12072018_0.pdf">Les bénéfices d’une meilleure autonomie numérique</a><span>France Stratégie working paper · 2018 · With Chakir Rachiq</span></li>
-        <li><a href="https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2020-na87-createursdentreprise-avril.pdf">Création d’entreprise : de la volonté au passage à l’acte</a><span>France Stratégie analysis note · 2020 · With Alain Trannoy and Christel Gilles</span></li>
-        <li><a href="https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2022-dt-seniors-creation-entreprises-26octobre.pdf">Quelle performance des entreprises créées par les seniors ?</a><span>France Stratégie working paper · 2022 · With Alain Trannoy, Christel Gilles, Léa Flamand and Manal Tannani</span></li>
+        {% assign publications = site.publications | sort: "order" %}
+        {% for publication in publications %}
+        <li><a href="{{ publication.pdf_url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a><span>{{ publication.detail | escape }}</span></li>
+        {% endfor %}
       </ul>
     </div>
   </section>

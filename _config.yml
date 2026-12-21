@@ -9,6 +9,8 @@ collections:
     output: false
   writing:
     output: true
+  publications:
+    output: false
 
 exclude:
   - README.md

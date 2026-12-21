@@ -591,6 +591,10 @@ p {
   line-height: 1.6;
 }
 
+.timeline-item div p + p {
+  margin-top: 0.55rem;
+}
+
 .teaching-experience {
   margin-top: 3rem;
 }
@@ -870,6 +874,23 @@ p {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   text-transform: uppercase;
+}
+
+.research-tags {
+  gap: 0.45rem;
+  margin: 0.4rem 0 1.1rem;
+}
+
+.research-tags li {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid #171717;
+  border-radius: 999px;
+  background: #171717;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 650;
+  line-height: 1.4;
+  text-transform: none;
 }
 
 .conference-section {
@@ -1278,6 +1299,7 @@ p {
   width: 64px;
   height: 64px;
   flex: 0 0 auto;
+  border: 1px solid #fff;
 }
 
 .project-brand-lockup p {

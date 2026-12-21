@@ -8,6 +8,8 @@ authors:
     url: https://www.linkedin.com/in/julien-idier-87221121/
   - name: Aurélien Espic
     url: https://www.linkedin.com/in/aur%C3%A9lien-espic-86a25819b
+tags:
+  - AnaCredit
 paper_url: /assets/papers/pd_channel_paper_2022_05_07.pdf
 figure: /assets/images/pge_v2.png
 figure_alt: Publicly guaranteed loan amounts in France during 2020
