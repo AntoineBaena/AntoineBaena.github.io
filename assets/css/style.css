@@ -421,7 +421,22 @@ p {
 }
 
 .section-heading h2,
-.section-intro h2,
+.section-intro h2 {
+  margin-bottom: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 6.5vw, 6rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.section-heading h2::after,
+.section-intro h2::after {
+  color: var(--accent);
+  content: ".";
+}
+
 .listing-header h1 {
   margin-bottom: 0;
   font-family: var(--font-body);
